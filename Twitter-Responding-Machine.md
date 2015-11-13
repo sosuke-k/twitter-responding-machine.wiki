@@ -9,4 +9,4 @@ Twitter上での投稿とその投稿に対する返信を１組の会話と考�
 
 林卓男, ed. 談話分析のアプローチ: 理論と実践. 研究社, 2008.
 
-please, see [here](../Speech-Act-Theory)
+please, see [here](Speech-Act-Theory)
