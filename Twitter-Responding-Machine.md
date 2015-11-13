@@ -1,4 +1,4 @@
-# Twitter Responding Machine
+## What about
 
 Twitter上での投稿とその投稿に対する返信を１組の会話と考えて、ある投稿に対する返信としてより自然な文章を自動生成するシステムの構築を目指しています。
 
